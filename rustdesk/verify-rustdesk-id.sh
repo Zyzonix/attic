@@ -31,7 +31,7 @@ printf "\n\nSetting RustDesk contents..."
 homes=$(ls /home)
 
 for home in $homes; do
-    rm /home/$homes/.config/RustDesk.toml
+    rm /home/$homes/.config/rustdesk/RustDesk.toml
     #sed -i "s/enc_id.*/id = '$ID'/g" /home/$home/.config/rustdesk/RustDesk.toml
     #sed -i "/id =.*/a\enc_id = ''" /home/$home/.config/rustdesk/RustDesk.toml
 done
